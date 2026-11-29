@@ -40,6 +40,11 @@ For the short tour, see the [README](../README.md).
 | ![Updates: works with chapters the copy lacks](../screenshots/76-updates.png) | ![Downloads rows carrying the gap](../screenshots/77-downloads-badges.png) |
 | ![Updates after a live check of a real downloaded work](../screenshots/78-updates-live.png) | ![A followed work with new chapters](../screenshots/79-updates-subscribed.png) |
 | ![Details of a subscribed work, with its real 15/? chapters](../screenshots/80-subscription-details.png) | |
+| ![Tools tab with Storefront](../screenshots/81-storefront-tools.png) | ![The Storefront Plugins catalogue](../screenshots/82-storefront-plugins.png) |
+| ![Searching Storefront for KO3](../screenshots/83-storefront-search.png) | ![KO3 as the only result](../screenshots/84-storefront-results.png) |
+| ![KO3 details with Install](../screenshots/85-storefront-ko3-details.png) | ![Storefront downloading the release](../screenshots/86-storefront-downloading.png) |
+| ![Installed, with the restart prompt](../screenshots/87-storefront-installed.png) | ![KO3 on the Tools tab after the restart](../screenshots/88-storefront-tools-ko3.png) |
+| ![The KO3 landing page after a Storefront install](../screenshots/89-storefront-ko3-home.png) | |
 | ![Back from a work returns to the listing's page](../screenshots/42-listing-page-restored.png) | ![Every fandom containing "cyber" in a letter](../screenshots/43-fandom-search.png) |
 | ![The older, simpler work card](../screenshots/44-legacy-work-list.png) | ![Author search lists the accounts a partial name matches](../screenshots/45-author-search.png) |
 | ![Sign in on the landing page](../screenshots/24-home-signed-out.png) | ![Account on the landing page](../screenshots/25-home-signed-in.png) |

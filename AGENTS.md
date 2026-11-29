@@ -238,17 +238,23 @@ Working rules for agents changing KO3 (an AO3 browser for KOReader).
   tracker before the log is attached, and the saved bundle is the fallback
   when neither the relay nor a maintainer token is reachable.
 
-## App Store
+## Plugin stores
 
-- Listing is discovery, not submission: the KOReader App Store searches the
-  GitHub topic `koreader-plugin` (plus repositories named `*.koplugin`), so
-  keep the topic, the root `README.md` and a versioned, non-prerelease release
-  whose zip roots at `ao3.koplugin/`.
+- The KOReader App Store is discovery, not submission: it searches the GitHub
+  topic `koreader-plugin` (plus repositories named `*.koplugin`), so keep the
+  topic, the root `README.md` and a versioned, non-prerelease release whose
+  zip roots at `ao3.koplugin/`.
 - `_meta.lua` keeps `name = "KO3"` even though KOReader ignores it and logs it
-  as deprecated. The store names an installed plugin from `_meta.name` and
+  as deprecated. The App Store names an installed plugin from `_meta.name` and
   falls back to the folder, so without it `ao3.koplugin` becomes "ao3" in the
   installed list; its overwrite guard then compares "ao3" with the archive's
   "KO3" and refuses updates. Keep `name` in step with `fullname`.
+- Storefront is the catalogue readers are most likely to install from. Its
+  live catalog is generated from GitHub and already lists `hemil2005/KO3`
+  with the latest release asset, so no submission is needed. Its install
+  confirmation names the plugin from the archive folder (`ao3.koplugin` →
+  "ao3"), not `_meta.name`; the user guide says so, and KOReader itself lists
+  the loaded plugin by `fullname` (KO3).
 
 ## Updates
 

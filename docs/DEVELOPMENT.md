@@ -266,6 +266,13 @@ Tested in the KOReader emulator with a native HTTP client (no browser):
   `fullname` it called the plugin "ao3" (the folder) and would refuse to
   update it with "KO3". `_meta.lua` therefore carries `name = "KO3"` beside
   `fullname`; KOReader ignores the field and logs it as deprecated.
+- Storefront 26.11.20: its live catalog (generated 2026-11-28 19:03, 956
+  plugins) already listed KO3 with the v1.9.2 asset, so installing needs no
+  submission. The emulator run opened **Tools → Storefront**, searched `KO3`,
+  installed the 2.7 MB release and restarted; the whole flow is
+  `screenshots/81`–`89`. Storefront's confirmation names the plugin from the
+  archive folder ("ao3"), not `_meta.name`; the Tools entry uses `fullname`
+  and says KO3.
 - Bug reports: query stripping, consent-gated log inclusion, report bundle
   writing, relay submission and token handling; the four screens render in
   the emulator (`screenshots/31`–`33`, `36`). The relay was tested live end

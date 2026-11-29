@@ -5,6 +5,54 @@ the tour, see the [README](../README.md).
 
 ---
 
+## Installing from Storefront
+
+[Storefront](https://github.com/ultimatejimmy/storefront.koplugin) is the
+community plugin catalogue for KOReader. If it is not on the device yet,
+install it from its releases page (copy `storefront.koplugin` into
+`koreader/plugins/`, then restart KOReader once).
+
+1. Open **Tools → Storefront**.
+
+   ![The Tools tab with Storefront](../screenshots/81-storefront-tools.png)
+
+2. Leave the **Plugins** tab selected and tap the magnifier in the top bar.
+
+   ![Storefront's Plugins list](../screenshots/82-storefront-plugins.png)
+
+3. Type `KO3` under **Search text** and tap **Apply**.
+
+   ![The search dialog with KO3 typed](../screenshots/83-storefront-search.png)
+
+4. Tap the **KO3** result.
+
+   ![KO3 as the only search result](../screenshots/84-storefront-results.png)
+
+5. On the KO3 page, tap **Install**. Storefront downloads the latest release
+   (1.9.2 when this was written) and unpacks it.
+
+   ![KO3 details with the Install button](../screenshots/85-storefront-ko3-details.png)
+
+   ![Storefront downloading the KO3 release](../screenshots/86-storefront-downloading.png)
+
+6. When the install finishes, tap **Restart now**.
+
+   ![Installed, with the restart prompt](../screenshots/87-storefront-installed.png)
+
+7. After KOReader restarts, open **Tools → KO3**.
+
+   ![KO3 on the Tools tab after the restart](../screenshots/88-storefront-tools-ko3.png)
+
+   ![The KO3 landing page](../screenshots/89-storefront-ko3-home.png)
+
+Storefront names the installed plugin after its folder, so its confirmation
+reads **"Installed plugin 'ao3'"** — the folder is `ao3.koplugin`. It is KO3;
+KOReader lists it as **KO3** as soon as it restarts.
+
+Storefront's **Updates** tab, and the plugin's own **Update KO3**, will offer
+later versions. The **Versions** tab on the detail page can install an older
+release.
+
 ## The app
 
 One menu entry opens the whole app. The landing page leads with the AO3 mark
